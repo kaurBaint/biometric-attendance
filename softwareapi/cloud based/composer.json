@@ -1,0 +1,20 @@
+{
+    "name": "absiddik/zkt-cloud",
+    "description": "ZKTco ADMS Cloud server",
+    "type": "n",
+    "license": "n",
+    "autoload": {
+        "psr-4": {
+            "Absiddik\\ZktCloud\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Abu Bakar Siddik",
+            "email": "absiddika@gmail.com"
+        }
+    ],
+    "require": {
+	"react/http": "1.8"
+    }
+}
